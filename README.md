@@ -89,7 +89,7 @@ tests/ Tests
 
 ## About
 
-Built by Ilyas Lamarti, Finance and Control student at emlyon business school. Questions and suggestions are welcome on [LinkedIn](https://linkedin.com/in/ilyas-lamarti) or in the issues.
+Built by Ilyas Lamarti, Finance student at emlyon business school. Questions and suggestions are welcome on [LinkedIn](https://linkedin.com/in/ilyas-lamarti) or in the issues.
 
 This is an educational project, not investment advice. It is not affiliated with any company mentioned.
 
