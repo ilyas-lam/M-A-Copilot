@@ -34,10 +34,17 @@ def test_demo_works_without_a_key():
 
 def test_changing_an_assumption_marks_the_brief_as_outdated():
     app = run()
-    app.number_input[0].set_value(0.0).run()
+    app.number_input[0].set_value(0).run()
     assert not app.exception
     assert "-4.8%" in app.error[0].value
     assert any("out of date" in w.value for w in app.warning)
+
+
+@pytest.mark.parametrize("synergies", [0, 1, 2, 3, 50, 300])
+def test_small_synergies_do_not_break_the_table(synergies):
+    app = run()
+    app.number_input[0].set_value(synergies).run()
+    assert not app.exception
 
 
 def test_access_code_protects_live_features(monkeypatch):

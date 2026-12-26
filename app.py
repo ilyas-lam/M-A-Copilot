@@ -198,8 +198,8 @@ with tab_deal:
         premium = st.slider("Premium over the share price (%)", 0.0, 100.0, start.premium * 100, 0.1, key=f"premium_{key}")
         stock = st.slider("Paid in new shares (%)", 0, 100, round(start.stock_share * 100), 5, key=f"stock_{key}",
                           help="The rest is paid in cash, funded with new debt.")
-        synergies = st.number_input(f"Yearly synergies before tax ({cur} m)", 0.0, value=float(start.synergies),
-                                    step=100.0, key=f"synergies_{key}")
+        synergies = st.number_input(f"Yearly synergies before tax ({cur} m)", 0, value=round(start.synergies),
+                                    step=100, key=f"synergies_{key}")
         debt_cost = st.slider("Cost of new debt (%)", 0.0, 15.0, start.cost_of_debt * 100, 0.25, key=f"debt_{key}")
         tax = st.slider("Tax rate (%)", 0.0, 50.0, start.tax_rate * 100, 0.5, key=f"tax_{key}")
     terms = DealTerms(cur, round(premium / 100, 6), stock / 100, synergies, round(debt_cost / 100, 6), round(tax / 100, 6))
@@ -236,8 +236,11 @@ with tab_deal:
         premiums, levels, grid = sensitivity(buyer, target, terms)
         shade = lambda v: "" if pd.isna(v) else (  # noqa: E731
             "background-color: rgba(34,139,84,.22)" if v >= 0 else "background-color: rgba(200,60,60,.22)")
+        labels = [money(v, cur) for v in levels]
+        if len(set(labels)) < len(labels):  # small amounts: show decimals so labels stay different
+            labels = [f"{cur} {v:,.2f}m" for v in levels]
         frame = pd.DataFrame(grid, index=[f"{p:.1%} premium" for p in premiums],
-                             columns=[money(v, cur) for v in levels], dtype="float64")
+                             columns=labels, dtype="float64")
         st.dataframe(frame.style.format(lambda v: percent(None if pd.isna(v) else v, signed=True)).map(shade), width="stretch")
 
         st.markdown("#### How the companies trade")

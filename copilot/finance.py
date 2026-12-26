@@ -138,7 +138,7 @@ def sensitivity(buyer: Company, target: Company, terms: DealTerms):
     premiums = [max(terms.premium + step, -0.5) for step in (-0.10, -0.05, 0, 0.05, 0.10)]
     top = terms.synergies
     if top <= 0:  # no synergies entered: show up to 2% of the target's revenue
-        top = 0.02 * (target.in_deal_currency("revenue") or 0)
+        top = max(0.02 * (target.in_deal_currency("revenue") or 0), 1)
     synergies = [top * part for part in (0, 0.25, 0.5, 0.75, 1)] if top > 0 else [0.0]
     grid = [
         [run_deal(buyer, target, replace(terms, premium=p, synergies=s)).accretion
