@@ -113,8 +113,6 @@ tests/ Tests
  
 ## About
  
-Built by Ilyas Lamarti, Finance student at emlyon business school. Questions and suggestions are welcome on [LinkedIn](https://linkedin.com/in/ilyas-lamarti) or in the issues.
- 
 This is an educational project, not investment advice. It is not affiliated with any company mentioned.
  
 [MIT License](LICENSE)
