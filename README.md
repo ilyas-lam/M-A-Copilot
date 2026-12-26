@@ -68,8 +68,16 @@ python -m streamlit run app.py
  
 The app opens at `http://localhost:8501`. The example needs nothing else.
  
-To research other companies, copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` and add a [Claude API key](https://platform.claude.com). The same file has an optional access code and daily spending limit.
- 
+To research other companies, create your own settings file:
+
+```bash
+cp .streamlit/secrets.toml.example .streamlit/secrets.toml
+```
+
+Open `.streamlit/secrets.toml`, add a [Claude API key](https://platform.claude.com) and restart the app. The file is ignored by Git, so your key stays on your computer.
+
+`ACCESS_CODE` can stay empty when you run the app locally. It is for a hosted version, where it stops strangers from spending the owner's API credit.
+
 To run the tests, which use a simulated API and cost nothing:
  
 ```bash
