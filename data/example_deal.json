@@ -1,0 +1,42 @@
+{
+  "context": {
+    "situation": "Historical example. On 27 May 2019 Fiat Chrysler (FCA) proposed a 50/50 all-share merger with Renault. FCA withdrew the proposal on the night of 5 to 6 June 2019, citing political conditions in France.",
+    "published terms": "Each Renault share would have received 5.328 new shares. FCA estimated yearly synergies above EUR 5.0bn, with about 80% reached in year four and all of it by the end of year six, and implementation costs of EUR 3bn to 4bn.",
+    "synergy sources": "FCA expected about 40% from purchasing, 30% from R&D and 20% from manufacturing and tooling.",
+    "shareholders": "The French state owned about 15% of Renault. Nissan also owned 15% and indicated it would abstain.",
+    "not modelled": "FCA shareholders would also have received a EUR 2.5bn special dividend to balance the two market values. This model leaves it out, so the premium shown is higher than the economic premium in the proposal."
+  },
+  "terms": {"currency": "EUR", "premium": 0.222, "stock_share": 1.0, "synergies": 5000, "cost_of_debt": 0.05, "tax_rate": 0.25},
+  "buyer": {
+    "name": "Fiat Chrysler (FCA)", "ticker": "FCA.MI", "currency": "EUR", "price_currency": "EUR", "is_financial": false,
+    "summary": "Italian-American carmaker whose brands included Fiat, Jeep, Ram, Dodge, Alfa Romeo and Maserati. Most of its profit came from North America.",
+    "figures": {
+      "revenue": {"value": 115410, "period": "FY2018", "source_url": "https://financialfilings.com/filings/stellantis-nv/earnings-release/2019/2493111/", "note": "Includes Magneti Marelli", "status": "saved example"},
+      "ebitda": {"value": null, "period": "", "source_url": "", "note": "Not in the results press release used", "status": "not found"},
+      "ebit": {"value": 7284, "period": "FY2018", "source_url": "https://financialfilings.com/filings/stellantis-nv/earnings-release/2019/2493111/", "note": "Adjusted EBIT, includes Magneti Marelli", "status": "saved example"},
+      "net_income": {"value": 3632, "period": "FY2018", "source_url": "https://financialfilings.com/filings/stellantis-nv/earnings-release/2019/2493111/", "note": "Total net profit, before minority interests", "status": "saved example"},
+      "net_debt": {"value": -1872, "period": "Dec 2018", "source_url": "https://financialfilings.com/filings/stellantis-nv/earnings-release/2019/2493111/", "note": "Net industrial cash", "status": "saved example"},
+      "shares": {"value": 1567.839, "period": "FY2018", "source_url": "https://financialfilings.com/filings/stellantis-nv/earnings-release/2019/2493111/", "note": "Weighted average diluted shares", "status": "saved example"},
+      "price": {"value": 11.46, "period": "24 May 2019", "source_url": "https://www.media.stellantis.com/pt-pt/fca-archive/press/fca-submits-proposal-for-a-transformative-merger-with-groupe-renault-to-create-preeminent-global-automotive-group", "note": "Last close before the proposal", "status": "saved example"},
+      "fx_financials": {"value": 1.0, "status": "same currency"},
+      "fx_price": {"value": 1.0, "status": "same currency"}
+    },
+    "developments": []
+  },
+  "target": {
+    "name": "Renault", "ticker": "RNO.PA", "currency": "EUR", "price_currency": "EUR", "is_financial": false,
+    "summary": "French carmaker whose brands included Renault, Dacia and Lada. It also held a large stake in Nissan and was an early mover in electric cars.",
+    "figures": {
+      "revenue": {"value": 57419, "period": "FY2018", "source_url": "https://www.renaultgroup.com/wp-content/uploads/2019/02/groupe-renault_earnings-report_2018.pdf", "note": "", "status": "saved example"},
+      "ebitda": {"value": 6857, "period": "FY2018", "source_url": "https://www.renaultgroup.com/wp-content/uploads/2019/02/groupe-renault_earnings-report_2018.pdf", "note": "Derived: group operating profit of EUR 3,612m plus depreciation, amortisation and impairment of EUR 3,245m", "status": "saved example"},
+      "ebit": {"value": 3612, "period": "FY2018", "source_url": "https://www.renaultgroup.com/wp-content/uploads/2019/02/groupe-renault_earnings-report_2018.pdf", "note": "Group operating profit, before other operating items", "status": "saved example"},
+      "net_income": {"value": 3302, "period": "FY2018", "source_url": "https://www.renaultgroup.com/wp-content/uploads/2019/02/groupe-renault_earnings-report_2018.pdf", "note": "Group share. Includes EUR 1,509m contributed by Nissan", "status": "saved example"},
+      "net_debt": {"value": -3702, "period": "Dec 2018", "source_url": "https://www.renaultgroup.com/wp-content/uploads/2019/02/groupe-renault_earnings-report_2018.pdf", "note": "Automotive net cash", "status": "saved example"},
+      "shares": {"value": 295.722, "period": "Apr 2019", "source_url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/CNS/2019/05/FCCNS171665_20190514.pdf", "note": "All issued shares. Reported EPS uses fewer shares, so it is higher", "status": "saved example"},
+      "price": {"value": 49.97, "period": "24 May 2019", "source_url": "https://investing.com/news/stock-market-news/fiat-chrysler-confirms-merger-talks-with-renault-1879363", "note": "Derived: price of EUR 57.46 on 27 May, reported as up 15% on the previous close", "status": "saved example"},
+      "fx_financials": {"value": 1.0, "status": "same currency"},
+      "fx_price": {"value": 1.0, "status": "same currency"}
+    },
+    "developments": []
+  }
+}
