@@ -106,7 +106,7 @@ app.py Streamlit interface
 copilot/ Calculations, AI steps, number check and spending limit
 context/ M&A playbook, brief format and manager's instructions
 data/ Saved example, with sources
-docs/ Screenshot
+docs/ Demo video
 tests/ Tests
 ```
 
