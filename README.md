@@ -6,7 +6,7 @@ Pick two listed companies. The app researches them, works out what the deal does
 
 **The AI researches and writes. Python does every calculation.**
 
-
+https://github.com/user-attachments/assets/76b51c1c-51d2-45f7-9e51-8d4970b044c9
 
 ## In the demo: what if LVMH bought Moncler?
 
